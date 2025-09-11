@@ -49,7 +49,7 @@ function Register() {
                     </div>
                     <button type="submit" className="w-full mb-4 text-[18px] mt-6 rounded-full bg-white text-emerald-800 hover:bg-[#27AE60] active:bg-[#155530] hover:text-white py-2 transition-colors duration-500 cursor-pointer">Sign Up</button>
                     <div >
-                        <span className="flex gap-3 ml-5 ">Already have an account? <Link to="/Login" className="text-[#3af889] hover:text-[#31d374] ">Login</Link></span>
+                        <span className="flex gap-3 ml-5 ">Already have an account?.. <Link to="/Login" className="text-[#3af889] hover:text-[#31d374] ">Login</Link></span>
                     </div>
                 </form>
             </div>
