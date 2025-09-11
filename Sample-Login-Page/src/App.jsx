@@ -1,6 +1,6 @@
 
 import { Routes, Route } from "react-router-dom";
-import loginBg from './assets/Loginbg.jpg';
+import loginBg from './assets/backimg.jpg';
 import Login from './Login';
 import Register from "./Register";
 
